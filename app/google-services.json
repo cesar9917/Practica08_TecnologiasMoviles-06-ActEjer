@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "916543351298",
+    "firebase_url": "https://repositoriofb-d4612-default-rtdb.firebaseio.com",
+    "project_id": "repositoriofb-d4612",
+    "storage_bucket": "repositoriofb-d4612.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:916543351298:android:df211a06858781f6c3951b",
+        "android_client_info": {
+          "package_name": "com.cesar.repositoriofb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmk2DEytqJxU5tMCuB2yB-JB4AzWKTzP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
